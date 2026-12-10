@@ -132,14 +132,6 @@ The broader research context includes published work on white-box machine learni
 
 The aim is to investigate whether interpretable mathematical models can capture the relationships between soil characteristics, treatment parameters, and strength development, while providing a reproducible basis for further geotechnical research.
 
-## License & Citation
-
-The project code is distributed under the MIT License.
-
-The dataset contains information extracted from published scientific literature. Users reusing the data should cite the original studies listed in `data/sources.csv`, alongside the repository where appropriate.
-
-Repository citation metadata is maintained in `CITATION.cff`.
-
 ---
 
 **Research Areas:** Artificial Intelligence · White-Box Machine Learning · GMDH Regression · Chitosan-Based Soil Stabilization · Expansive Soils · Sustainable Geotechnical Engineering
