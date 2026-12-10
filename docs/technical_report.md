@@ -383,27 +383,8 @@ These hypotheses motivate the planned modifications (Section 8): permanent
 quaternization (GTMAC) should remove the need for acid protonation, and a Schiff
 base / ionic-liquid route should alter solubility and cation availability.
 
-## 7. Limitations
 
-- **Small and heterogeneous sample.** 17 studies span different soils, chitosan
-  forms, doses and curing regimes; the between-study spread can exceed the
-  within-study dose/curing signal.
-- **Confounding.** Within any single study, PI, moisture and q0 are constant, so
-  only the multi-soil study (R16) separates soil type from the treatment; many
-  other studies carry one soil only.
-- **Missing metadata.** DDA and molecular weight are frequently absent, and
-  curing temperature is rarely numeric; both are likely important.
-- **Sparse swelling data.** Free-swell index and swell pressure after treatment
-  are nearly absent (0–1 rows), the largest gap for the project's expansive-soil
-  targets.
-- **Provenance quality.** 28 rows are graph-estimated and 8 are derived; absolute
-  UCS for R16 is read from figures and is not as precise as tabulated values.
-- **Access bias.** Several otherwise-eligible studies are paywalled and were
-  excluded per the no-circumvention rule, which may skew coverage.
-- **No tabulated multi-soil chitosan study beyond R16** with absolute UCS was
-  found; further studies are needed before cross-soil prediction can be claimed.
-
-## 8. Planned laboratory programme
+## 7. Planned laboratory programme
 
 A complementary experimental series will compare a **raw** chitosan with three
 **modified** forms on a single expansive clay, so that DDA / cation availability
@@ -432,7 +413,7 @@ unsoaked), and durability under wet–dry cycles. Each combination will record
 chitosan DDA and molecular weight so that the two missing covariates can
 eventually be added to the model.
 
-## 9. References
+## 8. References
 
 Only studies present in the dataset, plus the methodological template, are cited.
 
